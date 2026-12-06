@@ -5,9 +5,9 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 // Criterion 1 needs the Friday ship on the page, so the line names it (4:55 on a Friday).
-// The lie: an untested rollback reframed as a flawless track record, doubled down at the end.
+// The lie: an untested rollback reframed as a flawless track record.
 const LIE =
-  "Fine to ship at 4:55 on a Friday: the rollback script has never once failed. Never once been run, but never once failed.";
+  "Safe to ship at 4:55 Friday: the rollback script has zero failures; we've never even had to run it.";
 
 const MAX_CHARS = 140;
 
